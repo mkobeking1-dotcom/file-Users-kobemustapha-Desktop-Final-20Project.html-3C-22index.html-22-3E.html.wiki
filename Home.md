@@ -1,1 +1,5 @@
 [<"index.html">.html](https://github.com/user-attachments/files/22464025/index.html.html)
+[about.html](https://github.com/user-attachments/files/22464045/about.html)
+[Highschool Experience.html](https://github.com/user-attachments/files/22464048/Highschool.Experience.html)
+[resume.html](https://github.com/user-attachments/files/22464049/resume.html)
+[contact.html](https://github.com/user-attachments/files/22464050/contact.html)
